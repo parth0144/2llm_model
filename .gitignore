@@ -1,0 +1,8 @@
+MiniCPM5-1B-4bit/
+adapters/
+model_router_adapter/
+router/data/embeddings.pkl
+__pycache__/
+*.pyc
+.venv/
+.env
