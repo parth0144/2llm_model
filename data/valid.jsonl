@@ -1,0 +1,193 @@
+{"messages": [{"role": "user", "content": "help me set up github actions so my tests run automatically whenever someone opens a pull request"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Could you put together a professional email declining a job offer while keeping the door open for future opportunities?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "what's the capital of Japan?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "I need to write a heartfelt eulogy for my grandmother who loved gardening and always put her family first."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "What is photosynthesis?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Craft a persuasive op-ed arguing that professional athletes have a moral obligation to use their platforms for social change."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Derive the formula for the sum of a geometric series from first principles, and then show how it applies to calculating the present value of an annuity in personal finance."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "What does game theory tell us about why countries struggle to cooperate on climate change even when cooperation benefits everyone?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "I need to pull out all the dates and dollar amounts from this paragraph and list them separately: 'The contract was signed on March 4, 2022, with an initial payment of $5,000 due by April 1, 2022, and a final payment of $12,500 expected on June 30, 2022.'"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Give me the speed of light in simple terms."}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Forecast market recession indicators"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "I want to start meal prepping on Sundays \u2014 can you give me a practical guide for a beginner who has about two hours and wants healthy lunches for the work week?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Spell 'necessary'"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "I need to set up a CI pipeline that runs integration tests against a real PostgreSQL database using Docker Compose, tears down the environment after the tests, and reports coverage to Codecov."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Yes or no?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Draft a persuasive op-ed arguing that professional athletes have a moral obligation to use their platforms for social change."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "I have a meeting with my boss tomorrow about a raise \u2014 what are the main points I should bring up?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "I need a Bash script that monitors a directory for new CSV files and automatically loads them into a SQLite database."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "I need to categorize the following customer feedback into positive, negative, or neutral: 'The delivery was late but the product itself exceeded my expectations.'"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "is bitcoin a cryptocurrency?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "can you help me design the tables for a food delivery app? i need to track restaurants, menus, orders, and drivers"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "I need a regex pattern that validates international phone numbers including country codes but excluding extensions."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Can you write a Terraform configuration that provisions an RDS PostgreSQL instance inside a private VPC subnet with appropriate security groups?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "My merge conflict in a rebased feature branch has left duplicate migration files \u2014 walk me through resolving this safely without losing schema changes."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "What's wrong with my recursive Fibonacci implementation that's causing a stack overflow for inputs above 40, and how should I rewrite it using memoization?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "who sang Bohemian Rhapsody?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Is Bitcoin a type of cryptocurrency?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Refactor this monolithic 300-line class into smaller single-responsibility components following SOLID principles."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "List the key differences between aerobic and anaerobic exercise"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "I have to give a toast at my best friend's wedding and I want it to be genuinely funny and warm without any of the clich\u00e9s, roasting him just enough to get laughs but landing on something sincere at the end."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Help me think through the ethical implications of using AI-generated content in a high school classroom without telling students."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Hey, how are you doing today?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Draft a polite follow-up email to a client who hasn't responded in two weeks"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "If a small restaurant is consistently losing money on weekends despite high foot traffic, what are the most likely underlying causes and how would you investigate them?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Rewrite my apology"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "i wanna build a little tool that automatically renames all my photo files based on their EXIF date taken, how would i approach that?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Translate 'hello' to French"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "What are the measurable physical and psychological effects of chronic sleep deprivation, and how do they compound over weeks versus months?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Solve this logic puzzle"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "How does compound interest work against borrowers in credit card debt, and what payoff strategies are mathematically most efficient?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "What sport is played at Wimbledon?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Work through the pros and cons of universal basic income from economic, social, and political perspectives, then give a reasoned conclusion."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Can you turn this block of text into a clean bulleted list? 'Our team handles onboarding new clients, managing existing accounts, resolving billing disputes, and coordinating with the technical support department.'"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Take this paragraph from my college application and make it sound more authentic and less like I'm trying too hard: 'I have always been passionate about making a difference in my community through volunteer work and leadership.'"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Draft a polite but firm email to my landlord asking him to fix the broken heater that I've already mentioned twice."}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "What cognitive biases most commonly lead individual investors to underperform the market, and how can someone systematically counteract them?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Put together a structured weekly study schedule for someone preparing for the GMAT while working a full-time job."}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Evaluate whether a professional athlete in their late 20s should prioritize maximizing current earnings or invest heavily in post-career education and business ventures."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Bonjour in English?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "What does the term 'inflation' mean?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "I heard someone use the term 'GDP' in the news \u2014 what does that stand for?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Database index slow"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "My doctor mentioned 'hypertension' during my checkup \u2014 what is that?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Develop a thoughtful internal monologue for a first-generation college student on the night before they leave home for the first time."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Write a Terraform module that provisions an auto-scaling EC2 group behind an Application Load Balancer on AWS."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Review this paragraph from my memoir and help me sharpen the voice so it feels more like a specific person's inner world rather than generic reflection: 'I always felt like I was watching my own life from a distance, never quite landing in the moment everyone else seemed to inhabit so easily.'"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "I need to parse nested JSON from a third-party webhook that sometimes omits optional fields, and map it to a strongly typed C# record \u2014 can you write the deserialization logic with null safety?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Given this SQL query that's taking 8 seconds on a 10M-row table, suggest index changes and rewrite it to avoid the full table scan."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Lay out the steps for filing a small claims court case"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "what's the difference between a cold and the flu symptom-wise?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "How do mRNA vaccines differ mechanically from traditional vaccines, and what does the current evidence say about their long-term safety profile?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "What should I look for when comparing travel insurance plans before an international trip?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Think through what a sustainable weekly meal plan looks like for a family of four on a $150 budget, accounting for nutrition and variety."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Can you help me think through the ethical tension between a doctor's duty to patient confidentiality and their obligation to warn a third party who might be in danger?"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Walk me through the key factors that led to the collapse of the Roman Empire, weighing economic, military, and political causes against each other."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Who wrote Hamlet?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "CI pipeline failing"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Explain quantum entanglement mathematically"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Build a rate-limiting middleware for a FastAPI application that allows 100 requests per minute per API key."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Can you help me debug why my async Python function is blocking the event loop even though I'm using await correctly?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Water's boiling point?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Can you read this short story opening I wrote and tell me honestly whether the narrator's voice feels authentic or if it slips into melodrama \u2014 I've rewritten it three times and I can't tell anymore?"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "parse this CSV data"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Linked list reversal"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Craft a persuasive op-ed arguing that professional athletes have a moral obligation to speak out on social justice issues."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Is caffeine a stimulant?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "What language do people speak in Egypt?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Optimize my supply chain"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "What are the key trade-offs between index funds and actively managed funds for a 35-year-old with moderate risk tolerance and a 30-year investment horizon?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "can you look at this and tell me why it's so slow? it's a nested loop that checks for duplicates in a huge array and takes forever to run"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Weigh geopolitical conflict factors"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Summarize the key rules of basketball for someone who has never watched the sport"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Is lying ethical?"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "How should a first-time homebuyer weigh the financial trade-offs between a 15-year and a 30-year mortgage given current interest rates?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "My team uses both Slack and Microsoft Teams depending on the project \u2014 help me put together a short guide on when to use each tool and best practices for each."}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "My Express.js server keeps throwing 'Cannot set headers after they are sent to the client' \u2014 here's the middleware stack, can you find the issue?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "How do I evaluate whether a scientific study I read about in the news is actually credible, and what are the most common ways study results get distorted by the time they reach headlines?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Give me a regex pattern that extracts all ISO 8601 timestamps from a multiline log file, including those with timezone offsets"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Analyze the way Toni Morrison uses silence and what goes unsaid in 'Beloved' as a narrative device, and help me develop that observation into a thesis I could build a literary essay around."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Rewrite this paragraph from my college application essay so it feels more authentic and less like I'm trying too hard to impress."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Write a regex that extracts all IPv4 addresses from a log file but excludes loopback and private-range addresses."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "How do I refactor this monolithic 800-line React component into smaller reusable components without breaking the existing state management?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Hi there!"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "What's the difference between a clustered and non-clustered index in SQL Server, and can you show me how to create one that would speed up this slow query?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Tell me the color of a stop sign."}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Why does compounding interest feel so slow at first and then accelerate dramatically \u2014 can you show me the underlying math that explains that curve?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Summarize the key differences between the Roman Republic and the Roman Empire in terms of government structure."}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Break down the pros and cons of living in a big city versus a small town"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Write a Terraform module that provisions an AWS VPC with public and private subnets, an internet gateway, and a NAT gateway across two availability zones."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "I have a paragraph of customer feedback \u2014 can you pull out the main complaints and list them separately?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "How do I approach writing a personal statement for medical school that honestly addresses a period of academic failure without it overshadowing everything else I've accomplished?"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "help me figure out which streaming service makes the most sense for someone who mostly watches documentaries and sports"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "What factors should a college student weigh when deciding between taking on student loans to attend a prestigious university versus attending a cheaper state school debt-free?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "yo what does 'ephemeral' mean?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Create a Kubernetes deployment manifest for a stateful application that uses a PersistentVolumeClaim and a ConfigMap for environment variables"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Translate 'good morning' to French."}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Design and implement a least-recently-used cache in Java with O(1) get and put operations, using a combination of a HashMap and a doubly linked list."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Tell me the symbol for gold on the periodic table."}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Give me the symbol for gold on the periodic table."}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Can you help me rewrite this performance review comment to sound more constructive and less critical?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "How do I configure Kubernetes horizontal pod autoscaling based on a custom metric from Prometheus rather than CPU usage?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "My resume currently has all my experience in one big paragraph \u2014 can you help me reformat it into a clean bullet-point structure?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Review this non-compete clause in my employment contract and explain whether it seems overly restrictive: 'Employee agrees not to work in any related industry within 50 miles for 3 years after termination.'"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Can you write a SQL query that finds the top 5 customers by revenue for each region in the last 90 days, using window functions?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Explore the philosophical question of whether a person who commits a terrible act for genuinely good reasons deserves forgiveness."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "TypeScript types broken"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Draft a text message to my landlord asking about a leaky faucet repair"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Can you outline the steps involved in the home-buying process from start to finish?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "I'm trying to decide whether to pursue an MBA now or gain more industry experience first; help me think through the long-term career and financial trade-offs of each path given that I'm 27 with 4 years in consulting."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "I'm planning a three-week trip through Southeast Asia on a moderate budget and want to balance cultural immersion, food experiences, and some adventure activities \u2014 help me think through how to structure the itinerary and what trade-offs to consider."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Write a Terraform module that provisions an auto-scaling ECS cluster behind an Application Load Balancer with HTTPS."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "My teenage son told me he's been feeling hopeless lately \u2014 how should I approach this conversation with him tonight?"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Explain how compound interest works and why starting to save early makes such a big difference."}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "What language do people speak in Brazil?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Turn this bullet-point list into a professional summary paragraph: worked with clients, managed schedules, handled billing"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Help me think through whether it's ethically justifiable to lie to a terminally ill patient to protect them from distress."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Beautify my prose"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "How many sides does a hexagon have?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "How do I write a cover letter for a job I'm genuinely passionate about without it reading like every other cover letter that claims to be passionate?"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "what's better for losing weight, cardio or weight training?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Who wrote Romeo and Juliet?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Implement a rate limiter in Node.js using a sliding window algorithm backed by Redis, and expose it as an Express middleware."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "I'm evaluating two job offers \u2014 one pays $95k with full benefits and remote work, the other pays $115k but requires relocation to a high cost-of-living city with limited PTO \u2014 how should I structure a comparison to find the true value of each?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "If a train travels from City A to City B at 80 mph and returns at 60 mph, what is the average speed for the entire round trip and why is it not simply 70 mph?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Break down the trade-offs between renting and buying a home in a high-interest-rate environment for someone earning $85,000 a year."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "How did the 2008 financial crisis unfold step by step, and what systemic vulnerabilities made it so severe?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "How does the immune system distinguish between the body's own cells and foreign pathogens, and what goes wrong in autoimmune diseases at a mechanistic level?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Evaluate the geopolitical consequences of China's Belt and Road Initiative for developing nations in Sub-Saharan Africa."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "How many days in a leap year?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "What are the main differences between a Roth IRA and a traditional IRA?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Implement a binary search tree in Rust with insert, delete, and in-order traversal methods"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Someone at work used the term 'fiscal year' and I wasn't sure what it meant."}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Help me articulate why I want to leave a stable, well-paying job to pursue painting full-time, in a way that will resonate with my very practical parents."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Outline the key decision points a first-generation college student should navigate when choosing between a full scholarship at a regional school versus loans at a top-ranked university."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "ok so i've been trying to figure out if it's actually worth refinancing my mortgage right now \u2014 rates are at 6.8%, i bought at 4.2%, i have 22 years left on a $340k balance, and closing costs would be around $8k. can you actually run through the math and tell me if this makes sense?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Write a scene from the perspective of a defense attorney who privately believes her client is guilty but is committed to giving him a fair trial."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Git rebase gone wrong"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "can you help me work out the probability that at least two people in a group of 30 share a birthday? i know there's a formula but i want to actually understand why it works"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Debug this SQL"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "What makes Cormac McCarthy's prose style so distinctive, and how does he use punctuation and sentence rhythm to create tension in his novels?"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "What's the difference between a calorie deficit and intermittent fasting as weight loss strategies?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Convert this raw SQL query with five nested subqueries into a readable CTE-based version that performs the same aggregation"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "I need to send a professional email to my landlord asking him to fix the broken heating system in my apartment \u2014 can you draft something polite but firm?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "How does the electoral college system in the United States actually work?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "My loop breaks"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Convert this nested callback hell JavaScript code into a clean async/await implementation with proper error handling"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Who invented the telephone?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "difference between stocks bonds"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Is caffeine found naturally in tea leaves?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Break down the main differences between aerobic and anaerobic exercise and when you'd use each."}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Implement Dijkstra's algorithm in TypeScript and return not just the shortest distance but also the reconstructed path"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "i'm getting a weird memory leak in my node app, it starts fine but after a few hours RAM usage just keeps climbing"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Set up a pre-commit hook that runs ESLint and Prettier, blocks commits on errors, and auto-stages formatting fixes."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "i'm trying to decide between three job offers and they all have really different compensation structures \u2014 one is high base low equity, one is low base high equity at a late-stage startup, and one is consulting with variable income. how do i actually think through which one is best for my situation?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "What currency does Brazil use?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Create a React hook that debounces an API call and caches the results using a Map to avoid redundant network requests"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "My friend told me that the Eiffel Tower is in Berlin \u2014 is that correct?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "convert miles to kilometers guide"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Trace the chain of events that caused the 2008 financial crisis, identifying which failures were most preventable."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "extract key points here"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "I want to understand why the Roman Empire's western half collapsed in the 5th century while the eastern half survived for another thousand years; break down the political, economic, and military factors that account for this divergence."}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Write a scene in which two scientists who were once in love must decide together whether to release research that could save millions but destroy their careers."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "i need to make a case to my boss for a four-day work week but i want the argument to actually be persuasive and not just wishful thinking"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Examine vaccine efficacy data"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "How does the Krebs cycle produce ATP, and why is oxygen necessary for the process to continue efficiently?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "Write a short story set in 1920s Harlem where a jazz musician slowly realizes the melody he's been playing his whole life was stolen from his grandmother, weaving themes of cultural inheritance and identity throughout."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Draft a poem in the voice of a glacier slowly retreating, reflecting on the centuries it has witnessed."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Can you put together a polite but firm email to my landlord asking him to fix the broken heating unit that I've mentioned twice already?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "If a company has a profit margin of 8% and wants to increase net profit by 25% without changing its margin, how much does revenue need to grow, and what are realistic ways to achieve that?"}, {"role": "assistant", "content": "strong"}]}
+{"messages": [{"role": "user", "content": "What is the boiling point of water in Celsius?"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Examine the ethical tension between a journalist's duty to inform the public and the potential harm that publishing certain information can cause."}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "Show me how to read a nutrition label on packaged food"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "Write a Terraform module that provisions an AWS ECS Fargate service with an Application Load Balancer, auto-scaling based on CPU utilization, and stores secrets in AWS Secrets Manager."}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "Define entropy"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "reply to this job offer"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "What's the best way to handle database migrations in a zero-downtime deployment scenario for a high-traffic production app?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "thanks, that was super helpful!"}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "Polish my essay"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "What are the ethical tensions in a government using behavioral nudges \u2014 like default opt-ins for organ donation \u2014 to influence citizens without their explicit awareness?"}, {"role": "assistant", "content": "premium"}]}
+{"messages": [{"role": "user", "content": "I just bought some salmon and want to know if it's a type of freshwater or saltwater fish."}, {"role": "assistant", "content": "cheap"}]}
+{"messages": [{"role": "user", "content": "my friend is visiting from abroad and i want to plan a rough 3-day itinerary for Tokyo, any ideas?"}, {"role": "assistant", "content": "mid"}]}
+{"messages": [{"role": "user", "content": "How would I structure a GraphQL schema and resolvers for a social media app where users can have posts, comments, and followers, with efficient N+1 query prevention?"}, {"role": "assistant", "content": "elite"}]}
+{"messages": [{"role": "user", "content": "I'm writing a performance review for one of my employees and need help turning these rough notes into polished, constructive feedback sentences."}, {"role": "assistant", "content": "mid"}]}

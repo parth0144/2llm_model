@@ -1,0 +1,172 @@
+{
+  "cheap": {
+    "gpt-5-nano": [
+      "Very low-cost model for simple, short, low-risk language tasks.",
+      "Best for straightforward classification, extraction, rewriting, and tiny summaries.",
+      "Optimized for minimal token usage when the answer can be brief and direct.",
+      "Prefer this model when an older or smaller model can complete the task without quality loss.",
+      "Good when speed and cost matter more than nuance, creativity, or complex planning.",
+      "Use for lightweight utility work where an approximate but sensible answer is enough."
+    ],
+    "gpt-5.4-nano": [
+      "Low-cost model for structured formatting and simple operational transformations.",
+      "Best for small deterministic tasks such as cleanup, labeling, normalization, and concise drafting.",
+      "Slightly more capable than the cheapest nano option but still focused on low token consumption.",
+      "Prefer this model for simple tasks that need cleaner formatting or stricter instruction following.",
+      "Good for low-level assistant work that needs slightly more polish than the cheapest option.",
+      "Use when the task is simple but should still preserve structure and instruction details."
+    ],
+    "gemini-3.1-flash-lite-preview": [
+      "Fast lightweight model for simple factual, translation, summarization, and topic-identification work.",
+      "Best for quick responses where latency is more important than deep analysis.",
+      "Useful for high-volume workloads where short answers and low compute cost are important.",
+      "Prefer this model when the task is broad, easy, and does not need careful reasoning.",
+      "Good for low-level, high-volume routing when the task is easy and self-contained.",
+      "Use when a compact answer or lightweight brainstorm is enough."
+    ]
+  },
+  "mid": {
+    "gpt-5-mini": [
+      "Balanced mid-tier model for moderate coding, explanation, drafting, and planning tasks.",
+      "Best for practical work that needs reliable structure but not frontier-level reasoning.",
+      "Good cost-quality default when cheap models may be too shallow but premium models would be wasteful.",
+      "Prefer this model when the task can be solved with concise reasoning and moderate token usage.",
+      "Handles small implementation tasks, user-facing explanations, and normal business workflows.",
+      "Use for medium-complexity tasks with clear requirements and limited risk."
+    ],
+    "gpt-5.4-mini": [
+      "Capable mid-tier model for structured technical and analytical tasks.",
+      "Best for small backend work, lightweight SQL, tests, documentation, and comparison tasks.",
+      "Uses more capability than basic mini models but should still be chosen before strong models when adequate.",
+      "Prefer this model for moderate tasks that need accuracy but not deep architectural exploration.",
+      "Handles multi-step instructions better than nano models while staying cost-conscious.",
+      "Use when the task is not trivial but does not require deep architectural judgment."
+    ],
+    "gemini-2.5-flash": [
+      "Fast mid-tier model for summarization, extraction, research synthesis, and content variation.",
+      "Best for processing medium-length text and producing useful structured outputs quickly.",
+      "Good token-efficiency choice for broad reading tasks that do not require premium reasoning.",
+      "Prefer this model when speed, context scanning, and cost control matter together.",
+      "Handles broad context scanning and lightweight analysis with strong latency characteristics.",
+      "Use for moderate tasks that benefit from quick comprehension across more input."
+    ],
+    "gemini-3-flash-preview": [
+      "Fast general-purpose model for moderate reasoning, drafting, and product thinking.",
+      "Best for feature drafts, decision notes, prompt review, and concise multi-step answers.",
+      "Newer flash model with stronger synthesis, so reserve it for tasks that exceed older flash capability.",
+      "Prefer older or cheaper flash options when the task is only extraction, short summary, or simple rewrite.",
+      "Handles ambiguity better than low-tier models while staying efficient.",
+      "Use when the prompt needs more synthesis than extraction but not premium depth."
+    ]
+  },
+  "strong": {
+    "gpt-5": [
+      "Strong model for serious coding, debugging, system design, and technical analysis.",
+      "Best for implementation tasks where correctness, edge cases, and maintainability matter.",
+      "Established strong-tier choice that should be used before newer strong models when sufficient.",
+      "Good cost-control option for high-level work that does not need the newest model's extra depth.",
+      "Handles complex instructions, production-oriented reasoning, and detailed technical outputs.",
+      "Use when the task is important, technical, and too complex for mid-tier models."
+    ],
+    "gpt-5.1": [
+      "Strong model for codebase changes, refactoring, incident diagnosis, and access-control logic.",
+      "Best for tasks that require careful state management, migration thinking, or review discipline.",
+      "More capable than the base strong model but still a cost-aware choice for production engineering.",
+      "Prefer this model when correctness matters but the task does not justify the highest strong-tier cost.",
+      "Handles moderate-to-high complexity engineering problems with attention to constraints.",
+      "Use when the request needs strong coding ability and careful technical judgment."
+    ],
+    "gpt-5.2": [
+      "Strong model for deeper backend, data, reliability, and distributed workflow tasks.",
+      "Best for optimization, background jobs, technical design, cloud debugging, and complex SQL.",
+      "Newer and more capable strong-tier model, likely to spend more reasoning tokens on hard problems.",
+      "Reserve this model for tasks where older strong models may miss architectural or operational details.",
+      "Handles multi-component systems and operational tradeoffs with stronger reasoning depth.",
+      "Use when the task has meaningful complexity but does not require elite-level synthesis."
+    ],
+    "gemini-2.5-pro": [
+      "Strong model for long-context technical reading, architecture comparison, and analytical synthesis.",
+      "Best for understanding documentation, requirements, benchmarks, and product analytics questions.",
+      "Cost-effective pro option for analysis-heavy work when the newest pro model is unnecessary.",
+      "Prefer this model for substantial reading and comparison tasks that still have bounded complexity.",
+      "Handles broad context and ambiguity with good comparative reasoning.",
+      "Use when the request involves reading, comparing, and synthesizing substantial information."
+    ],
+    "gemini-3.1-pro-preview": [
+      "Strong model for cross-system analysis, security planning, observability, and consistency tradeoffs.",
+      "Best for complex technical synthesis across multiple documents, services, or constraints.",
+      "Newer pro preview model with stronger reasoning, so use it only when older pro models may be insufficient.",
+      "Reserve this model for advanced planning where extra token spend is justified by risk or ambiguity.",
+      "Handles high-level engineering reasoning with broad architectural context.",
+      "Use for strong-tier tasks that require systems thinking and careful tradeoff analysis."
+    ]
+  },
+  "premium": {
+    "gpt-5.4": [
+      "Premium model for complex enterprise architecture, security, compliance, and strategy.",
+      "Best for high-stakes technical plans where reliability and risk management matter.",
+      "Older premium option compared with gpt-5.5, useful when premium quality is needed at lower relative cost.",
+      "Prefer this model before newer premium models when the work is complex but not exceptionally difficult.",
+      "Handles broad constraints, organizational impact, and multi-step strategic reasoning.",
+      "Use when the task is complex, consequential, and needs polished technical judgment."
+    ],
+    "gpt-5.5": [
+      "Premium model for difficult algorithms, distributed systems, concurrency, and critical migrations.",
+      "Best for hard technical problems requiring rigorous reasoning and robust solution design.",
+      "Newer premium model that may use more reasoning tokens, so reserve it for tasks where extra depth matters.",
+      "Avoid using this model for work that an older premium or strong model can solve reliably.",
+      "Handles subtle bugs, scale constraints, regulated environments, and deep tradeoff analysis.",
+      "Use when the problem is technically demanding and needs top-tier analytical depth."
+    ],
+    "claude-sonnet-4-5@20250929": [
+      "Premium model for nuanced writing, policy analysis, executive communication, and sensitive synthesis.",
+      "Best for high-context language tasks that require tone control and careful judgment.",
+      "Earlier Sonnet option that can be preferred for polished writing when the newest Sonnet is not required.",
+      "Good cost-control choice for high-level non-code work that does not need maximum reasoning depth.",
+      "Handles ambiguity, stakeholder nuance, and emotionally or politically sensitive material well.",
+      "Use when the output must be thoughtful, polished, and context-aware."
+    ],
+    "claude-sonnet-4-6": [
+      "Premium model for ambiguous planning, workflow design, technical review, and developer documentation.",
+      "Best for turning unclear requirements into coherent decisions and polished artifacts.",
+      "Newer Sonnet option, so reserve it for cases where extra nuance or stronger synthesis is valuable.",
+      "Avoid this model for routine polished writing that an earlier Sonnet can handle with fewer tokens or lower cost.",
+      "Handles complex proposals, long-form documentation, and careful risk analysis.",
+      "Use when the task needs both structure and nuanced written judgment."
+    ]
+  },
+  "elite": {
+    "gpt-5.5": [
+      "Elite model for the hardest mission-critical engineering, security, and systems problems.",
+      "Best for frontier-level technical reasoning under strict constraints and high risk.",
+      "Newest elite GPT option, likely to spend more reasoning tokens, so use it only when the task truly needs it.",
+      "Avoid this model when gpt-5.4 or a premium model can deliver a reliable solution at lower cost.",
+      "Handles severe outages, complex distributed authorization, formal architecture, and difficult design problems.",
+      "Use when the prompt requires the strongest available technical reasoning inside the elite tier."
+    ],
+    "gpt-5.4": [
+      "Elite model for large-scale platform strategy, reliability, security, and modernization work.",
+      "Best for critical technical planning across infrastructure, regulated systems, and multi-region deployments.",
+      "Older elite GPT option that should be preferred over gpt-5.5 when it can solve the task well.",
+      "Good elite cost-optimization choice for difficult architecture work that does not require the newest model.",
+      "Handles high-throughput architectures, breach analysis, and risk-managed transformation.",
+      "Use when the task requires senior technical leadership and deep system-level planning."
+    ],
+    "claude-opus-4-6": [
+      "Elite model for deep strategic reasoning, governance, policy, and complex organizational tradeoffs.",
+      "Best for ambiguous high-stakes questions requiring careful synthesis and judgment.",
+      "Earlier Opus option that can be preferred when elite nuance is needed but maximum newer-model cost is not justified.",
+      "Good cost-control choice for strategic, human, policy-heavy, or ethical problems that do not need the latest Opus.",
+      "Handles long documents, uncertainty, sensitive decisions, and multi-perspective analysis.",
+      "Use when the problem is strategic, human, policy-heavy, or ethically complex."
+    ],
+    "claude-opus-4-7": [
+      "Elite model for comprehensive architecture review, multi-agent systems, and critical technical strategy.",
+      "Best for complex distributed design, microservice tradeoffs, and competing launch strategies.",
+      "Newest Opus option, so reserve it for the broadest or most ambiguous elite-level reasoning tasks.",
+      "Avoid this model when claude-opus-4-6 can provide enough quality with lower expected cost or token usage.",
+      "Handles ambiguous frontier problems that require synthesis across engineering and product constraints.",
+      "Use when the task needs the broadest strategic and technical judgment."
+    ]
+  }
+}
